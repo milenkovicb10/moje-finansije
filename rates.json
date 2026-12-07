@@ -1,0 +1,7 @@
+{
+  "rates": [
+    { "code": "EUR", "date": "2026-12-07", "parity": 1, "exchange_middle": 117.6479 },
+    { "code": "USD", "date": "2026-12-07", "parity": 1, "exchange_middle": 108.8123 },
+    { "code": "CHF", "date": "2026-12-07", "parity": 1, "exchange_middle": 127.7809 }
+  ]
+}
